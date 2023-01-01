@@ -20,8 +20,17 @@
 [tensura.webm](https://user-images.githubusercontent.com/20166026/210113710-21b7a83b-4e3f-4f73-822e-9d7ea968e2c7.webm)
 [image [MConverter.eu].webm](https://user-images.githubusercontent.com/20166026/210148818-87011277-0967-4cc0-8f63-3f60cd3409ae.webm)
 
+
 [anyavid_agadgwwaajzyqfi_AgADgwwAAjZyqFI.webm](https://user-images.githubusercontent.com/20166026/210111874-68d63fa8-5dfe-4117-b479-6ceb3319068c.webm)
 
 [made_in_abyss_anim_agaduh8aatjtkuk_AgADUh8AAtjtkUk.webm](https://user-images.githubusercontent.com/20166026/210112857-d661e2bd-4982-4b69-933a-a805713e6b42.webm)
 
 [diy-224d800f99.webm](https://user-images.githubusercontent.com/20166026/210150374-e29c42e8-1c30-4150-a92e-098779d02444.webm)
+
+[yoruwa-nekoto-issho.webm](https://user-images.githubusercontent.com/20166026/210170506-abb73c42-c336-4369-aa9e-b21119e3b2fb.webm)
+
+```sh
+ffmpeg -ss 00:00:16 -to 00:00:21 -i "[HYSUB][Yoru wa Neko to Issho][22][1920x1080][BIG5_MP4].mp4" -an -filter:v "crop=900:900:400:1" out5a.webm -r 30
+```
+
+<img width="512" alt="DALL·E 2022-12-26 18 09 08 - archery with traditional mongolian script, dongbei scene" src="https://user-images.githubusercontent.com/20166026/210172346-a38301e0-fbc9-4ec0-a524-a7ed0c139777.png">
