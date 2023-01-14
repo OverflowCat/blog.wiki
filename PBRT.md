@@ -3,3 +3,4 @@
 ![ecosys-rec](https://user-images.githubusercontent.com/20166026/212490756-206ba1cd-4ef7-4a25-90fe-502279a37ddf.png)
 ![ecosys](https://user-images.githubusercontent.com/20166026/212490780-624fafad-8a7f-432d-a62d-7446285b8fe2.png)
 ![1.3.4](https://pbr-book.org/3ed-2018/Introduction/Class%20Relationships.svg)
+![Class Relationships](https://user-images.githubusercontent.com/20166026/212491991-3ba3c837-aa92-41b7-b941-69e49cd64865.svg)
